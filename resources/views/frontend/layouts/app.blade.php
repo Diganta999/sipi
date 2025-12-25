@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Website</title>
+    <title>SIPI</title>
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
 <body class="flex flex-col min-h-screen">
@@ -16,6 +16,8 @@
     {{-- Page Content --}}
     <main class="flex-1 p-6 md:p-12 gap-6">
         @yield('content')
+        @yield('home')
+        @yield('about')
     </main>
 
     {{-- Footer --}}

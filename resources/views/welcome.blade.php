@@ -1,7 +1,8 @@
 @extends('frontend.layouts.app')
 
-@section('content')
-    <h1>Welcome Home Page</h1>
+@section('home')
+    @include('components.hero')
+    @include('components.hero2')
 @endsection
 
 

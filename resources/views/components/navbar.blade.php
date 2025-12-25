@@ -12,7 +12,7 @@
             <!-- Desktop Menu -->
             <div class="hidden md:flex space-x-6 font-medium text-gray-700">
                 <a href="/" class="hover:text-indigo-600 transition">Home</a>
-                <a href="#" class="hover:text-indigo-600 transition">About</a>
+                <a href="/about" class="hover:text-indigo-600 transition">About</a>
                 <a href="#" class="hover:text-indigo-600 transition">Courses</a>
                 <a href="#" class="hover:text-indigo-600 transition">Blog</a>
                 <a href="#" class="hover:text-indigo-600 transition">Contact</a>
