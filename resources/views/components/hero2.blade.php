@@ -1,4 +1,4 @@
-<section class="bg-gradient-to-br from-blue-50 via-white to-indigo-50 py-16 md:py-24">
+<section class="bg-gradient-to-br from-blue-50 via-white to-indigo-50 py-16 md:py-24 rounded-2xl">
     <div class="container mx-auto px-4 md:px-8">
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
             

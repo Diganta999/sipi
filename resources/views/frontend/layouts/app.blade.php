@@ -18,6 +18,8 @@
         @yield('content')
         @yield('home')
         @yield('about')
+        @yield('courses')
+        @yield('blog')
     </main>
 
     {{-- Footer --}}
