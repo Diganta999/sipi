@@ -1,6 +1,6 @@
 @extends('frontend.layouts.app')
 
-@section('title', 'Our Courses')
+@section('title', 'University Courses')
 
 @section('content')
 

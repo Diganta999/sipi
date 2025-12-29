@@ -1,4 +1,5 @@
 @extends('frontend.layouts.app')
+@section('title', 'University about')
 @section('about')
 @include('components.abouthero')
 <div class="font-body text-gray-800">

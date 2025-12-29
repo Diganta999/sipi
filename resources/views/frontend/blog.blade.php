@@ -19,7 +19,7 @@
     <div class="container mx-auto px-6">
         <div class="grid md:grid-cols-2 gap-12 items-center">
 
-            <img src="{{ asset('images/blog/featured.jpg') }}"
+            <img src="{{ asset('images/library.png') }}"
                  class="rounded-3xl shadow-xl">
 
             <div>
@@ -37,7 +37,7 @@
                 </p>
 
                 <a href="#"
-                   class="inline-block bg-university-primary text-white px-6 py-3 rounded-full font-semibold hover:bg-blue-900 transition">
+                   class="inline-block bg-amber-400 text-white px-6 py-3 rounded-full font-semibold hover:bg-blue-900 transition">
                     Read More →
                 </a>
             </div>
@@ -84,7 +84,7 @@
             <!-- Pagination Placeholder -->
             <div class="mt-16 flex justify-center">
                 <div class="flex gap-3">
-                    <span class="px-4 py-2 bg-university-primary text-white rounded-full">1</span>
+                    <span class="px-4 py-2 bg-blue-900 text-white rounded-full">1</span>
                     <span class="px-4 py-2 bg-gray-200 rounded-full">2</span>
                     <span class="px-4 py-2 bg-gray-200 rounded-full">3</span>
                 </div>
@@ -95,11 +95,11 @@
         <aside class="space-y-10">
 
             <!-- Categories -->
-            <div class="bg-university-light p-6 rounded-2xl">
+            <div class="bg-yellow-400  p-6 rounded-2xl">
                 <h3 class="text-xl font-bold mb-4">
                     Categories
                 </h3>
-                <ul class="space-y-3 text-gray-700">
+                <ul class="space-y-3  text-white">
                     <li>🎓 Academics</li>
                     <li>🔬 Research</li>
                     <li>🏫 Campus Life</li>
@@ -108,7 +108,7 @@
             </div>
 
             <!-- Recent Posts -->
-            <div class="bg-university-light p-6 rounded-2xl">
+            <div class="bg-blue-900 text-white p-6 rounded-2xl">
                 <h3 class="text-xl font-bold mb-4">
                     Recent Posts
                 </h3>
@@ -130,7 +130,7 @@
 </section>
 
 <!-- ================= CTA ================= -->
-<section class="py-20 bg-university-primary text-white text-center">
+<section class="py-20 bg-university-primary text- text-center">
     <h2 class="text-4xl font-bold mb-4">
         Want to Stay Updated?
     </h2>
@@ -138,7 +138,7 @@
         Subscribe to our university blog and never miss an update.
     </p>
     <a href="#"
-       class="inline-block bg-university-accent px-8 py-4 rounded-full font-semibold hover:opacity-90">
+       class="inline-block bg-yellow-400 px-8 py-4 rounded-full font-semibold hover:opacity-90">
         Subscribe Now
     </a>
 </section>
